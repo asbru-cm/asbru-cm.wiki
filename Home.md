@@ -7,4 +7,4 @@ See our [README](https://github.com/asbru-cm/asbru-cm/blob/master/README.md)
 ## Installation
 
 - [Pre-built packages](https://github.com/asbru-cm/asbru-cm/releases)
-- Manual installation
+- [Manual installation](https://github.com/asbru-cm/asbru-cm/wiki/Manual-installation)
