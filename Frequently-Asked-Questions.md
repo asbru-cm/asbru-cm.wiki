@@ -36,7 +36,7 @@ Please contact us if you can help building package for other distributions.
 
 ## When will you release the first stable version of Ásbrú Connection Manager ?
 
-We believe the current release candidates are stable enough but are waiting for more testers to give feedback about how the software is packaged on the various distributions.
+We believe the [latest release candidate](https://github.com/asbru-cm/asbru-cm/releases) is stable enough but are waiting for more testers to give feedback about how the software is packaged on the various distributions.
 
 Please let us know your experience so we can move quicker to the first stable version !
 
