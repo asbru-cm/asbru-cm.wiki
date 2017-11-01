@@ -1,0 +1,45 @@
+# About Ásbrú Connection Manager
+
+## What is Ásbrú Connection Manager ?
+
+Ásbrú Connection Manager is a user interface that helps organizing remote terminal sessions and automating repetitive tasks.
+
+## Why did you call that project "Ásbrú" ?
+
+In Norse mythology, [Ásbrú](https://en.wikipedia.org/wiki/Bifr%C3%B6st) refers to a burning rainbow bridge that connects Midgard (Earth) and Asgard, the realm of the gods.
+
+## Is this a fork of PAC (Perl Auto Connector) Manager ?
+
+Yes.
+
+As [David Torrejon Vaquerizas](https://github.com/perseo22), the author of PAC Manager, could not find time, for some reasons that we respect, to continue the work on his project and was not open for external contributions ([see this](https://github.com/perseo22/pacmanager/issues/57)), a fork was needed to ensure the future and give the opportunity to the community to take over.
+
+# Technical
+
+## What operating systems are supported ?
+
+Ásbrú Connection Manager should work fine on any GNU/Linux based system that supports [gtk2-perl](http://gtk2-perl.sourceforge.net/).
+
+As of today, the core Ásbrú Connection Manager is releasing packages and necessary dependencies for the following system:
+
+- Debian Stretch
+- Ubuntu Xenian
+- Ubuntu Artful
+
+Please contact us if you can help building package for other distributions.
+
+## How can I fix the message _Gtk-Message **: Failed to load module "canberra-gtk-module"_ ?
+
+    sudo apt install canberra-gtk-module
+
+# Roadmap
+
+## Perl is not very popular and Gtk2 is obsolete, why don't you migrate to <write your favorite technology> ?
+
+Our main objective is to build a new community project based on [PAC Manager](https://github.com/perseo22/pacmanager) that would guarantee that David's work is not lost and gets properly supported.
+
+The first step to meet that objective is to take the software "as is" and have a proper packaging workflow.
+
+We also strongly believe that a techology migration will be required to ensure some future to Ásbrú but this will just be a positive consequence of a sucessful community.
+
+If you have knowledge and time to work on a new version that would be based on your favorite technology, please join us so we can start this together.
