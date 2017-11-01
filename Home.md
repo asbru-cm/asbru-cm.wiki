@@ -4,6 +4,10 @@ Welcome to the Ásbrú Connection Manager wiki.
 
 See our [README](https://github.com/asbru-cm/asbru-cm/blob/master/README.md)
 
+## Frequently Asked Questions
+
+Please read our [FAQ](https://github.com/asbru-cm/asbru-cm/wiki/Frequently-Asked-Questions) page.
+
 ## Installation
 
 - [Pre-built packages](https://github.com/asbru-cm/asbru-cm/releases)
