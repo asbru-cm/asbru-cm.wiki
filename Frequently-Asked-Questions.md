@@ -20,11 +20,11 @@ As [David Torrejon Vaquerizas](https://github.com/perseo22), the author of PAC M
 
 Ásbrú Connection Manager should work fine on any GNU/Linux based system that supports [gtk2-perl](http://gtk2-perl.sourceforge.net/).
 
-As of today, the core Ásbrú Connection Manager is releasing packages and necessary dependencies for the following system:
+As of today, the core Ásbrú Connection Manager is releasing packages and necessary dependencies for the following systems:
 
-- Debian Stretch
-- Ubuntu Xenian
-- Ubuntu Artful
+- [Debian Stretch](https://wiki.debian.org/DebianStretch)
+- [Ubuntu Xenian](http://releases.ubuntu.com/xenial/)
+- [Ubuntu Artful](http://releases.ubuntu.com/artful/)
 
 Please contact us if you can help building package for other distributions.
 
@@ -33,6 +33,12 @@ Please contact us if you can help building package for other distributions.
     sudo apt install canberra-gtk-module
 
 # Roadmap
+
+## When will you release the first stable version of Ásbrú Connection Manager ?
+
+We believe the current release candidates are stable enough but are waiting for more testers to give feedback about how the software is packaged on the various distributions.
+
+Please let us know your experience so we can move quicker to the first stable version !
 
 ## Perl is not very popular and Gtk2 is obsolete, why don't you migrate to <write your favorite technology> ?
 
