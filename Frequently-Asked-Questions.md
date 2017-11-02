@@ -25,12 +25,9 @@ As of today, the core Ásbrú Connection Manager is releasing packages and neces
 - [Debian Stretch](https://wiki.debian.org/DebianStretch)
 - [Ubuntu Xenian](http://releases.ubuntu.com/xenial/)
 - [Ubuntu Artful](http://releases.ubuntu.com/artful/)
+- [Linux Mint Sonya](https://linuxmint.com/release.php?id=29)
 
 Please contact us if you can help building package for other distributions.
-
-## How can I fix the message _Gtk-Message **: Failed to load module "canberra-gtk-module"_ ?
-
-    sudo apt install canberra-gtk-module
 
 # Roadmap
 
