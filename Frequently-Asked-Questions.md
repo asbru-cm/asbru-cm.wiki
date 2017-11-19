@@ -23,9 +23,11 @@ As [David Torrejon Vaquerizas](https://github.com/perseo22), the author of PAC M
 As of today, the core Ásbrú Connection Manager is releasing packages and necessary dependencies for the following systems:
 
 - [Debian Stretch](https://wiki.debian.org/DebianStretch)
+- [Ubuntu Trusty](http://releases.ubuntu.com/trusty/)
 - [Ubuntu Xenian](http://releases.ubuntu.com/xenial/)
 - [Ubuntu Artful](http://releases.ubuntu.com/artful/)
 - [Linux Mint Sonya](https://linuxmint.com/release.php?id=29)
+- [Fedora 26](https://docs.fedoraproject.org/f26/release-notes/index.html)
 
 Please contact us if you can help building package for other distributions.
 
