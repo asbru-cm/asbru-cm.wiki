@@ -28,6 +28,7 @@ As of today, the core Ásbrú Connection Manager is releasing packages and neces
 - [Ubuntu "Artful" 17.10](http://releases.ubuntu.com/artful/)
 - [Linux Mint Sonya](https://linuxmint.com/release.php?id=29)
 - [Fedora 26](https://docs.fedoraproject.org/f26/release-notes/index.html)
+- [Manjaro](https://manjaro.org/)
 
 Please contact us if you can help building package for other distributions.
 
@@ -45,6 +46,13 @@ Our main objective is to build a new community project based on [PAC Manager](ht
 
 The first step to meet that objective is to take the software "as is" and have a proper packaging workflow.
 
-We also strongly believe that a techology migration will be required to ensure some future to Ásbrú but this will just be a positive consequence of a sucessful community.
+We also strongly believe that a technology migration will be required to ensure some future to Ásbrú but this will just be a positive consequence of a successful community.
 
 If you have knowledge and time to work on a new version that would be based on your favorite technology, please join us so we can start this together.
+
+## When will you release a version based on Gtk3 ?
+
+This is a major change that will require a lot of time and effort.  There is no clear view on when a new version will be ready.  Or even if it will even be ready ;-p
+
+Please join our efforts by looking at our [migration project](https://github.com/asbru-cm/asbru-cm/projects/1) and feel free to contribute.
+
