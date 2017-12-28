@@ -28,6 +28,7 @@ As of today, the core Ásbrú Connection Manager is releasing packages and neces
 - [Ubuntu "Artful" 17.10](http://releases.ubuntu.com/artful/)
 - [Linux Mint Sonya](https://linuxmint.com/release.php?id=29)
 - [Fedora 26](https://docs.fedoraproject.org/f26/release-notes/index.html)
+- [Fedora 27](https://docs.fedoraproject.org/f27/release-notes/index.html)
 - [Manjaro](https://manjaro.org/)
 
 Please contact us if you can help building package for other distributions.
