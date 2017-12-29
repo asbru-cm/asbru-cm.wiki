@@ -1,0 +1,19 @@
+# Automated builds
+
+All commits on any published branch on the [Ásbrú CM repository](https://github.com/asbru-cm/asbru-cm) will create a new build job on [Travis CI](https://travis-ci.org/asbru-cm/asbru-cm/branches).
+
+Tagged commits will be deployed to our [main repository](https://packagecloud.io/asbru-cm/asbru-cm).
+
+Commits on the master branch will be deployed to our [snapshot repository](https://packagecloud.io/asbru-cm/snapshots).  Snapshot version is built on the current Ásbrú CM version plus the build timestamp (example: 5.0.1~1514541696).
+
+All builds are post-fixed with a build number (-1, -2, ...).
+
+# Release instructions
+
+- Update change logs in the following files:
+  - [dist/deb/debian/changelog](https://github.com/asbru-cm/asbru-cm/blob/master/dist/deb/debian/changelog)
+  - [dist/rpm/asbru.spec](https://github.com/asbru-cm/asbru-cm/blob/master/dist/rpm/asbru.spec)
+- Check $APPVERSION in the following file:
+  - [lib/PACUtils.pm](https://github.com/asbru-cm/asbru-cm/blob/master/lib/PACUtils.pm)
+- Tag the commit to be used for the release and push it to main repository
+- Create new release notes for the new release on https://github.com/asbru-cm/asbru-cm/releases
