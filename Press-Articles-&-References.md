@@ -1,0 +1,10 @@
+They are talking about our project (a bit more than just a copy/paste of our [README](https://github.com/asbru-cm/asbru-cm/blob/master/README.md)):
+
+- https://www.root.cz/clanky/softwarova-sklizen-8-11-2017/
+
+Other references:
+
+- https://www.maketecheasier.com/software/asbru-connection-manager/
+- https://alternativeto.net/software/asbru-connection-manager/
+
+Feel free to submit other articles and references on our [IRC channel](https://webchat.st-city.net/#asbru-cm) or by [email](contact@asbru-cm.net).
