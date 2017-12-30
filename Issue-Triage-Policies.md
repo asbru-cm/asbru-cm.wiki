@@ -1,6 +1,8 @@
-# Labels
+# Unlabelled issues
 
 Initial triage involves fist labelling an issue appropriately, so untriaged issues can be discovered by searching for issues without any labels.
+
+# Labels
 
 We are using the following labels:
 
