@@ -41,7 +41,7 @@ Let us know if you need help to get started with this environment.
 
 # How can I contribute to the project ?
 
-## New features
+## New features / bug fixes
 
 The main language is Perl so if you have some knowledge in that language or if you want to learn by doing, look into the [open issues](https://github.com/asbru-cm/asbru-cm/issues) marked as "Help Wanted" and submit a [pull request](https://help.github.com/articles/about-pull-requests/).
 
