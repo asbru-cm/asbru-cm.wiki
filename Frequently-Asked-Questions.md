@@ -35,11 +35,42 @@ Please contact us if you can help building package for other distributions.
 
 # Roadmap
 
-## When will you release the first stable version of Ásbrú Connection Manager ?
+## When will you release the next stable version of Ásbrú Connection Manager ?
 
-We believe the [latest release candidate](https://github.com/asbru-cm/asbru-cm/releases) is stable enough but are waiting for more testers to give feedback about how the software is packaged on the various distributions.
+Unless a blocking issue would be found, our plan is to release a stable version of Ásbrú Connection Manager (on average) every 4 months.
 
-Please let us know your experience so we can move quicker to the first stable version !
+Please make sure new features are developed by contributing to the project :)
+
+## How can I contribute to the project ?
+
+### New features
+
+The main language is Perl so if you have some knowledge in that language or if you want to learn by doing, look into the [open issues](https://github.com/asbru-cm/asbru-cm/issues) marked as "Help Wanted" and submit a [pull request](https://help.github.com/articles/about-pull-requests/).
+
+### Code quality
+
+Please also note that code quality is important so if you just want to review the code and contribute by suggesting minor quality improvements, we will be happy to merge your pull requests as well.
+
+### Triaging issues
+
+Reported issues are very important and need care; we need to understand them correctly, confirm the bug (if any), confirm the interest of an enhancement, be sure it does not go stale.  If you are not a developer, please consider helping in that area and participate actively to the issue triage work.
+
+### Documentation
+
+As of today, there is no "official" documentation about Ásbrú Connection Manager.  If you are fluent in English, love to teach to others and/or want to discover all the hidden features of the software, you may want to starting writing documentation !
+
+Any contribution or improvement on the existing documentation would also be very much appreciated.
+
+### Packaging
+
+If you know (or want to learn) how to package Ásbrú Connection Manager for a particular platform, let us know so we can add this platform in our list of supported environments.
+
+### Promotion
+
+Let the world know this project exists !  There are many ways but here are a few simple ideas:
+
+- Star the project on GitHub (https://github.com/asbru-cm/asbru-cm/stargazers)
+- Mark the project as an alternative of ... (https://alternativeto.net/software/asbru-connection-manager/)
 
 ## Perl is not very popular and Gtk2 is obsolete, why don't you migrate to <write your favorite technology> ?
 
@@ -56,4 +87,3 @@ If you have knowledge and time to work on a new version that would be based on y
 This is a major change that will require a lot of time and effort.  There is no clear view on when a new version will be ready.  Or even if it will even be ready ;-p
 
 Please join our efforts by looking at our [migration project](https://github.com/asbru-cm/asbru-cm/projects/1) and feel free to contribute.
-
