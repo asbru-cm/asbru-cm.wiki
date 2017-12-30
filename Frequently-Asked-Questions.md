@@ -53,6 +53,8 @@ Please also note that code quality is important so if you just want to review th
 
 Reported issues are very important and need care; we need to understand them correctly, confirm the bug (if any), confirm the interest of an enhancement, be sure it does not go stale.  If you are not a developer, please consider helping in that area and participate actively to the issue triage work.
 
+See our [issue triage policies](https://github.com/asbru-cm/asbru-cm/wiki/Issue-Triage-Policies) for more information.
+
 ## Documentation
 
 As of today, there is no "official" documentation about Ásbrú Connection Manager.  If you are fluent in English, love to teach to others and/or want to discover all the hidden features of the software, you may want to starting writing documentation !
