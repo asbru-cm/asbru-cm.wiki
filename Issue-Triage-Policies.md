@@ -4,7 +4,7 @@ Initial triage involves fist labelling an issue appropriately, so untriaged issu
 
 # Labels
 
-We are using the following labels:
+We are using the following labels and here is what they mean:
 
 - [bug](https://github.com/asbru-cm/asbru-cm/labels/bug): the issue describes a confirmed bug that needs to be fixed
 - [documentation](https://github.com/asbru-cm/asbru-cm/labels/documentation): the issue describes an expected behavior that should be part of the software documentation
@@ -19,4 +19,4 @@ We are using the following labels:
 
 # Outdated issues
 
-For issues labeled with "more information needed" that haven't been updated in the last 2 weeks, a reminder should be sent about the kind of feedback that is expected and the issue will be marked as "awaiting feedback". After 7 more days, if no response has been made by anyone on the issue, the issue should be closed.
+For issues labeled with "more information needed" that haven't been updated in the last 14 days, a reminder should be sent about the kind of feedback that is expected and the issue will be marked as "awaiting feedback". After 7 more days, if no response has been made by anyone on the issue, the issue should be closed.
