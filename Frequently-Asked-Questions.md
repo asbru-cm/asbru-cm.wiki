@@ -33,6 +33,12 @@ As of today, the core Ásbrú Connection Manager is releasing packages and neces
 
 Please contact us if you can help building package for other distributions.
 
+## What IDE (including editor and debugger) do you use to develop Ásbrú Connection Manager ?
+
+[Eclipse](https://www.eclipse.org) with [EPIC](http://www.epic-ide.org/).
+
+Let us know if you need help to get started with this environment.
+
 # How can I contribute to the project ?
 
 ## New features
