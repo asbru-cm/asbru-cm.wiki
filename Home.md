@@ -13,6 +13,12 @@ Please read our [FAQ](https://github.com/asbru-cm/asbru-cm/wiki/Frequently-Asked
 - [Pre-built packages](https://github.com/asbru-cm/asbru-cm/releases)
 - [Manual installation](https://github.com/asbru-cm/asbru-cm/wiki/Manual-installation)
 
+## Tips and tricks
+
+- [How to merge two (yaml) configuration files](https://github.com/asbru-cm/asbru-cm/wiki/Tips-and-Tricks#how-to-merge-two-yaml-configuration-files-)
+
+Feel free to [submit yours](https://github.com/asbru-cm/asbru-cm/issues) (as a new issue) !
+
 ## Credits
 
 An open source project would not exist without many other open initiatives.  This project is not an expection and we are using many free source code written by hundreds and hundreds poeple.  Here we try to give them the credit they merit, let us know if we forget one of them.
