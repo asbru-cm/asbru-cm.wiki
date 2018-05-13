@@ -2,7 +2,7 @@ On this page you will find some tips (and sometimes tricks ;-p) to better use Á
 
 ## How to merge two (yaml) configuration files ?
 
-By @Prototype-X
+By [@Prototype-X](https://github.com/Prototype-X)
 
 - Open ````pac-src.yml```` and copy all between tags ````environments:```` and ````tmp:````
 - Paste to ````pac-dst.yml```` between last host variables: [] and ````tmp:````
