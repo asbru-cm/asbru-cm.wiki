@@ -24,7 +24,7 @@ By default, those configuration files are located in ```~/.config/pac```.
 
 ## Colors are different in Ásbrú-CM terminals vs PAC Manager terminals
 
-See #7.
+See [#13](https://github.com/asbru-cm/asbru-cm/issues/13) and [#94](https://github.com/asbru-cm/asbru-cm/issues/94).
 
 # Technical
 
