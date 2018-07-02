@@ -14,6 +14,18 @@ Yes.
 
 As [David Torrejon Vaquerizas](https://github.com/perseo22), the author of PAC Manager, could not find time, for some reasons that we respect, to continue the work on his project and was not open for external contributions ([see this](https://github.com/perseo22/pacmanager/issues/57)), a fork was needed to ensure the future and give the opportunity to the community to take over.
 
+# Upgrade from PAC Manager
+
+## How can I upgrade from PAC Manager to Ásbrú-CM ?
+
+PAC Manager and Ásbrú-CM share the same configuration files and Ásbrú-CM should correctly handle the legacy PAC Manager files.  If you plan to revert to PAC Manager later, or even "just in case", it is highly advisable to backup your configuration files before doing any test with Ásbrú-CM.
+
+By default, those configuration files are located in ```~/.config/pac```.
+
+## Colors are different in to Ásbrú-CM vs terminal or PAC Manager
+
+See #7
+
 # Technical
 
 ## What operating systems are supported ?
