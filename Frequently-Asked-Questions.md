@@ -22,9 +22,9 @@ PAC Manager and Ásbrú-CM share the same configuration files and Ásbrú-CM sho
 
 By default, those configuration files are located in ```~/.config/pac```.
 
-## Colors are different in to Ásbrú-CM vs terminal or PAC Manager
+## Colors are different in Ásbrú-CM terminals vs PAC Manager terminals
 
-See #7
+See #7.
 
 # Technical
 
