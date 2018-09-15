@@ -21,7 +21,7 @@ Feel free to [submit yours](https://github.com/asbru-cm/asbru-cm/issues) (as a n
 
 ## Credits
 
-An open source project would not exist without many other open initiatives.  This project is not an expection and we are using many free source code written by hundreds and hundreds poeple.  Here we try to give them the credit they merit, let us know if we forget one of them.
+An open source project would not exist without many other open initiatives.  This project is not an exception and we are using many free source code written by hundreds and hundreds people.  Here we try to give them the credit they merit, let us know if we forget one of them.
 
 ### Logo
 
