@@ -6,7 +6,7 @@ If you don't want to use any of the pre-built package, here are instructions to 
 - Perl interface to the GNOME libraries (http://gtk2-perl.sourceforge.net/)
 - Gnome2::Vte (https://github.com/GNOME/perl-Gnome2-Vte)
 - OpenSSH client
-- Telenet client
+- Telnet client
 - FTP client
 
 ### Clone repository
