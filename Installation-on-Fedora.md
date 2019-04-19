@@ -1,6 +1,6 @@
 # Latest release
 
-To install the latest release on a fresh Fedora system, use the following instructions:
+To install the latest release on a fresh [Fedora](https://getfedora.org/) system, use the following instructions:
 
 ```
 curl -s https://packagecloud.io/install/repositories/asbru-cm/asbru-cm/script.rpm.sh | sudo bash
