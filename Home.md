@@ -10,6 +10,7 @@ Please read our [FAQ](https://github.com/asbru-cm/asbru-cm/wiki/Frequently-Asked
 
 ## Installation
 
+- [on Ubuntu](https://github.com/asbru-cm/asbru-cm/wiki/installation-on-ubuntu)
 - [Pre-built packages](https://github.com/asbru-cm/asbru-cm/releases)
 - [Manual installation](https://github.com/asbru-cm/asbru-cm/wiki/Manual-installation)
 
