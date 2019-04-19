@@ -1,6 +1,6 @@
 # Latest release
 
-To install the latest release on fresh Ubuntu system, use the following instructions:
+To install the latest release on a fresh Ubuntu system, use the following instructions:
 
 ```
 sudo apt-add-repository multiverse
