@@ -35,12 +35,21 @@ See [#13](https://github.com/asbru-cm/asbru-cm/issues/13) and [#94](https://gith
 As of today, the core Ásbrú Connection Manager is releasing packages and necessary dependencies for the following systems:
 
 - [Debian Stretch](https://wiki.debian.org/DebianStretch)
+- [Debian Buster](https://wiki.debian.org/DebianBuster)
 - [Ubuntu "Trusty" 14.04 LTS](http://releases.ubuntu.com/trusty/)
 - [Ubuntu "Xenian" 16.04 LTS](http://releases.ubuntu.com/xenial/)
 - [Ubuntu "Artful" 17.10](http://releases.ubuntu.com/artful/)
-- [Linux Mint Sonya](https://linuxmint.com/release.php?id=29)
+- [Ubuntu "Bionic" 18.04](http://releases.ubuntu.com/bionic/)
+- [Ubuntu "Cosmic" 18.10](http://releases.ubuntu.com/cosmic/)
+- [Ubuntu "Disco" 18.09](http://releases.ubuntu.com/disco/)
+- [Linux Mint 18.2 Sonya](https://linuxmint.com/release.php?id=29)
+- [Linux Mint 18.3 Sylvia](https://linuxmint.com/release.php?id=31)
+- [Linux Mint 19 Tara](https://linuxmint.com/release.php?id=32)
+- [Linux Mint 19.1 Tessa](https://linuxmint.com/release.php?id=34)
 - [Fedora 26](https://docs.fedoraproject.org/f26/release-notes/index.html)
 - [Fedora 27](https://docs.fedoraproject.org/f27/release-notes/index.html)
+- [Fedora 28](https://docs.fedoraproject.org/f28/release-notes/index.html)
+- [Fedora 29](https://docs.fedoraproject.org/f29/release-notes/index.html)
 - [Manjaro](https://manjaro.org/)
 
 Please contact us if you can help building package for other distributions.
