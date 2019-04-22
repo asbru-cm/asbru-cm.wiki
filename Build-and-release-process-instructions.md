@@ -13,9 +13,11 @@ All builds are post-fixed with a build number (-1, -2, ...).
 - Update change logs in the following files:
   - [dist/deb/debian/changelog](https://github.com/asbru-cm/asbru-cm/blob/master/dist/deb/debian/changelog)
   - [dist/rpm/asbru.spec](https://github.com/asbru-cm/asbru-cm/blob/master/dist/rpm/asbru.spec)
-- Check $APPVERSION in the following file:
+- (If not yet done) Update $APPVERSION in the following file:
   - [lib/PACUtils.pm](https://github.com/asbru-cm/asbru-cm/blob/master/lib/PACUtils.pm)
 - Check copyright years in all files but especially in the following file (for the "about" message):
   - [lib/PACMain.pm](https://github.com/asbru-cm/asbru-cm/blob/master/lib/PACMain.pm)
 - Tag the commit to be used for the release and push it to main repository
 - Create new release notes for the new release on https://github.com/asbru-cm/asbru-cm/releases
+- Update $APPVERSION (to the next release) in the following file:
+  - [lib/PACUtils.pm](https://github.com/asbru-cm/asbru-cm/blob/master/lib/PACUtils.pm)
