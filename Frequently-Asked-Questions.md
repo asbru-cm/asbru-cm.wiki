@@ -38,7 +38,6 @@ As of today, the core Ásbrú Connection Manager is releasing packages and neces
 - [Debian Buster](https://wiki.debian.org/DebianBuster)
 - [Ubuntu "Trusty" 14.04 LTS](http://releases.ubuntu.com/trusty/)
 - [Ubuntu "Xenian" 16.04 LTS](http://releases.ubuntu.com/xenial/)
-- [Ubuntu "Artful" 17.10](http://releases.ubuntu.com/artful/)
 - [Ubuntu "Bionic" 18.04](http://releases.ubuntu.com/bionic/)
 - [Ubuntu "Cosmic" 18.10](http://releases.ubuntu.com/cosmic/)
 - [Ubuntu "Disco" 18.09](http://releases.ubuntu.com/disco/)
