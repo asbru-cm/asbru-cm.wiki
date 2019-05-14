@@ -14,7 +14,7 @@ We are using the following labels and here is what they mean:
 - [help wanted](https://github.com/asbru-cm/asbru-cm/labels/help%20wanted): this issue would require more work that the core team is not committed to do and is asking help of the community
 - [more information needed](https://github.com/asbru-cm/asbru-cm/labels/more%20information%20needed): this issue requires more information to be correctly understood and/or accepted
 - [awaiting feedback](https://github.com/asbru-cm/asbru-cm/labels/awaiting%20feedback): this issue needs more feedback from the community and will be closed soon if no additional comment is added to the issue.
-- [invalid](https://github.com/asbru-cm/asbru-cm/labels/invalid): this issue has not valid purpose and should be ignored
+- [invalid](https://github.com/asbru-cm/asbru-cm/labels/invalid): this issue has no valid purpose and should be ignored
 - [wontfix](https://github.com/asbru-cm/asbru-cm/labels/wontfix): this issue describes a problem that will not be fix in this project.  It can be a problem in another project (please reference it) or something that is not desirable (please explain).
 
 # Outdated issues
