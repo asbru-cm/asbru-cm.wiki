@@ -93,6 +93,11 @@ Let the world know this project exists !  There are many ways but here are a few
 - Mark the project as an alternative of ... (https://alternativeto.net/software/asbru-connection-manager/)
 - Write a review of the project and let us know so we can add it to [our references](https://github.com/asbru-cm/asbru-cm/wiki/Press-Articles-&-References).
 
+## Financial
+
+You can support the project financially on Liberapay (https://liberapay.com/asbru-cm).
+Even a symbolic contribution will be greatly appreciated.
+
 # Roadmap
 
 ## When will you release the next stable version of Ásbrú Connection Manager ?
@@ -116,3 +121,7 @@ If you have knowledge and time to work on a new version that would be based on y
 This is a major change that will require a lot of time and effort.  There is no clear view on when a new version will be ready.  Or even if it will even be ready ;-p
 
 Please join our efforts by looking at our [migration project](https://github.com/asbru-cm/asbru-cm/projects/1) and feel free to contribute.
+
+## When will you release a version for Windows and Mac ?
+
+Not before we have finalized the port to Gtk3 (see above).
