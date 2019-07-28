@@ -13,5 +13,5 @@ To install the latest development snapshot, use the following instructions:
 
 ```
 curl -s https://packagecloud.io/install/repositories/asbru-cm/snapshots/script.rpm.sh | sudo bash
-sudo dnf install asbru-cm --repo=asbru-cm_snapshots
+sudo dnf install asbru-cm
 ```
