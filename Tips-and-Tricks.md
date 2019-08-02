@@ -13,3 +13,9 @@ Task: append hosts and groups from ````pac-src.yml```` to ````pac-dst.yml````
 - Find in ````pac-dst.yml```` second ````__PAC__ROOT__:```` and remove it
 - Save file ````pac-dst.yml````
 - Import connections from ````pac-dst.yml````
+
+## How to use a Putty Private Key (.ppk) in Ásbrú Connection Manager
+
+You will have to convert your Putty Key to an OpenSSH Key first. How this would work is perfectly explained here:
+
+https://superuser.com/questions/232362/how-to-convert-ppk-key-to-openssh-key-under-linux/232365#232365
