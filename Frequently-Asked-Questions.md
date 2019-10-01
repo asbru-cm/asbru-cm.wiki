@@ -53,6 +53,17 @@ As of today, the core Ásbrú Connection Manager is releasing packages and neces
 
 Please contact us if you can help building package for other distributions.
 
+## Why don't you support the legacy version XYZ of my favorite distribution ?
+
+The Ásbrú Connection Manager project team only supports the distributions that are actively maintained.  Support for any version reaching its end of life will be dropped.
+
+For your information, here are links to the EOL policies and dates of the major distributions:
+
+- Debian: https://wiki.debian.org/DebianReleases
+- Ubuntu: https://ubuntu.com/about/release-cycle
+- Fedora: https://fedoraproject.org/wiki/End_of_life
+- Linux Mint: https://www.linuxmint.com/download_all.php
+
 ## What IDE (including editor and debugger) do you use to develop Ásbrú Connection Manager ?
 
 [Eclipse](https://www.eclipse.org) with [EPIC](http://www.epic-ide.org/).
