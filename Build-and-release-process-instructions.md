@@ -21,3 +21,14 @@ All builds are post-fixed with a build number (-1, -2, ...).
 - Create new release notes for the new release on https://github.com/asbru-cm/asbru-cm/releases
 - Update $APPVERSION (to the next release) in the following file:
   - [lib/PACUtils.pm](https://github.com/asbru-cm/asbru-cm/blob/master/lib/PACUtils.pm)
+
+# Generate CHANGELOG.md
+
+After releasing a new version don't forget to generate a new CHANGELOG.md
+
+github_changelog_generator --token 5c83b6c2ccd2368ad730b3352a5b89192c7b0738 --release-branch master --future-release 5.2.1
+- Get the github_changelog_generator from here: https://github.com/github-changelog-generator/github-changelog-generator
+- Get a personal access token for GitHub: https://github.com/settings/tokens
+- Run the generator: github_changelog_generator --token <yourtoken> --release-branch master
+
+Don't forget to push the new CHANGELOG.md
