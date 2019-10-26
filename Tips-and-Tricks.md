@@ -1,5 +1,9 @@
 On this page you will find some tips (and sometimes tricks ;-p) to better use Ásbrú Connection Manager.  Feel free to contribute by [submitting your tips](https://github.com/asbru-cm/asbru-cm/issues) !
 
+## What are and how to use a "Cluster" in Ásbrú Connection Manager ?
+
+See article [Create and Manage Clusters](https://github.com/asbru-cm/asbru-cm/wiki/Create-and-Manage-Clusters) written by [@hanspr](https://github.com/hanspr)
+
 ## How to merge two (yaml) configuration files ?
 
 By [@Prototype-X](https://github.com/Prototype-X)
