@@ -19,6 +19,7 @@ Please read our [FAQ](https://github.com/asbru-cm/asbru-cm/wiki/Frequently-Asked
 
 ## Tips and tricks
 
+- [Create and Manage Clusters](https://github.com/asbru-cm/asbru-cm/wiki/Create-and-Manage-Clusters) written by [@hanspr](https://github.com/hanspr)
 - [How to merge two (yaml) configuration files](https://github.com/asbru-cm/asbru-cm/wiki/Tips-and-Tricks#how-to-merge-two-yaml-configuration-files-)
 
 Feel free to [submit yours](https://github.com/asbru-cm/asbru-cm/issues) (as a new issue) !
