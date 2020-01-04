@@ -2,11 +2,11 @@ On this page you will find some tips (and sometimes tricks ;-p) to better use Á
 
 ## What are and how to use a "Cluster" in Ásbrú Connection Manager ?
 
-See article [Create and Manage Clusters](https://github.com/asbru-cm/asbru-cm/wiki/Create-and-Manage-Clusters) written by [@hanspr](https://github.com/hanspr)
+See article [Create and Manage Clusters](https://github.com/asbru-cm/asbru-cm/wiki/Create-and-Manage-Clusters) written by [Hans Peyrot](https://github.com/hanspr)
 
 ## Can I use Two-factor Authentication with Ásbrú Connection Manager ?
 
-Yes, see an example in the article (Two-factor Authentication)[https://github.com/asbru-cm/asbru-cm/wiki/Two-factor-authentication]
+Yes, see an example in the article [Two-factor Authentication](https://github.com/asbru-cm/asbru-cm/wiki/Two-factor-authentication)
 
 ## How to merge two (yaml) configuration files ?
 
