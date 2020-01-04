@@ -21,6 +21,7 @@ Please read our [FAQ](https://github.com/asbru-cm/asbru-cm/wiki/Frequently-Asked
 
 - [Create and Manage Clusters](https://github.com/asbru-cm/asbru-cm/wiki/Create-and-Manage-Clusters) written by [@hanspr](https://github.com/hanspr)
 - [How to merge two (yaml) configuration files](https://github.com/asbru-cm/asbru-cm/wiki/Tips-and-Tricks#how-to-merge-two-yaml-configuration-files-)
+- [Two-factor authentication (2FA)](https://github.com/asbru-cm/asbru-cm/wiki/Two-factor-authentication)
 
 Feel free to [submit yours](https://github.com/asbru-cm/asbru-cm/issues) (as a new issue) !
 
