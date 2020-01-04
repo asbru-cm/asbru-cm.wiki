@@ -1,4 +1,4 @@
-This article has been written by (@hanspr)[https://github.com/hanspr]
+This article has been written by [Hans Peyrot](https://github.com/hanspr)
 
 # Why do you need a cluster ?
 
