@@ -4,16 +4,17 @@ This [initial quick](https://github.com/asbru-cm/asbru-cm/issues/300) note has b
 
 You can use Two-factor authentication [(2FA)](https://en.wikipedia.org/wiki/Multi-factor_authentication) Time-Based One-Time Password ([TOTP](https://www.ietf.org/rfc/rfc6238.txt)) with Ásbrú Connection Manager !
 
-You just need to select ```Manual``` under ```Authentication```.
+In the ```Connection Details``` settings do this under ```Authentication``` settings block:
+- first select ```User / Password``` and set the username
+- then select ```Manual```
+Even though that next to ```Manual``` it says it will not auto-login and that you need to manually enter the user name, it does use the username set under ```User / Password``` and log you in
 
-You'll also need to use a private key authentication and, on the server, to setup [google-authenticator](https://github.com/google/google-authenticator-libpam) to enable 2FA TOTP.
+After setting this up, The only prompt while connecting is for TOTP.
 
-One extra surprise/convenience is that even though that next to ```Manual``` it says it will not auto-login and that you need to manually enter the user name ... it does use the username set under "User / Password" :)
-
-So the only prompt is for TOTP, after getting past that I got logged in as the user set under "User / Password".
-
-So there is a way to use TOTP without you needing to input your username every time.
+These instructions assume you're using private key authentication. It might also work for password authentication by adding password along the username but nobody has tested it.
 
 ***
+
+On the server side, you may want to setup [google-authenticator](https://github.com/google/google-authenticator-libpam) to enable 2FA TOTP.
 
 You also may want to consider other alternatives like [FreeOTP](https://freeotp.github.io/) and/or the [OATH toolkit](http://www.nongnu.org/oath-toolkit/).
