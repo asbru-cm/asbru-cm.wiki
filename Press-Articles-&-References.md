@@ -1,6 +1,7 @@
 They are talking about our project (a bit more than just a copy/paste of our [README](https://github.com/asbru-cm/asbru-cm/blob/master/README.md)):
 
 - https://www.root.cz/clanky/softwarova-sklizen-8-11-2017/
+- https://jeudiel.com/pasando-de-mremoteng-a-asbru-connection-manager-pac-manager/
 
 Other references:
 
