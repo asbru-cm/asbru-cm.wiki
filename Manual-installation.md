@@ -3,8 +3,8 @@ If you don't want to use any of the pre-built package, here are instructions to 
 ### Prerequisites
 
 - Perl 5.22 or above (https://www.perl.org/)
+- VTE 0.48 or above(GNOME Terminal Emulator widget, https://developer.gnome.org/vte/)
 - Perl interface to the GNOME libraries (http://gtk2-perl.sourceforge.net/)
-- Gnome2::Vte (https://github.com/GNOME/perl-Gnome2-Vte)
 - OpenSSH client
 - Telnet client
 - FTP client
@@ -20,9 +20,13 @@ If you don't want to use any of the pre-built package, here are instructions to 
 
 ### Additional information for Debian systems
 
-If you are using a Debian-based system, here are more specific instructions to install prerequisites:
+If you are using a Debian-based system, here are the list of dependency package to install:
 
-#### System packages
+    # apt install perl libvte-2.91-0 libcairo-perl libglib-perl libpango-perl libsocket6-perl libexpect-perl libnet-proxy-perl libyaml-perl libcrypt-cbc-perl libcrypt-blowfish-perl libgtk3-perl libnet-arp-perl libossp-uuid-perl openssh-client telnet ftp libcrypt-rijndael-perl libxml-parser-perl libcanberra-gtk-module dbus-x11 libx11-guitest-perl libgtk3-simplelist-perl gir1.2-wnck-3.0 gir1.2-vte-2.91
+
+### Legacy v5.x
+
+For the records, the legacy v5.x version of Ásbrú Connection Manager was based on Gtk2.  Here are the list of packages to install
 
     # apt install perl gtk2-engines-pixbuf libvte9 libcairo-perl libgtk2-perl libglib-perl libpango-perl libgnome2-gconf-perl libsocket6-perl libexpect-perl libnet-proxy-perl libyaml-perl libcrypt-cbc-perl libcrypt-blowfish-perl libgtk2-perl libgtk2-gladexml-perl libgtk2-ex-simple-list-perl libnet-arp-perl libossp-uuid-perl openssh-client telnet ftp libcrypt-rijndael-perl libxml-parser-perl libgtk2-unique-perl
 
