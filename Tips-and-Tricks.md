@@ -1,5 +1,9 @@
 On this page you will find some tips (and sometimes tricks ;-p) to better use Ásbrú Connection Manager.  Feel free to contribute by [submitting your tips](https://github.com/asbru-cm/asbru-cm/issues) !
 
+## How do I keep a safe copy of my connections list ?
+
+By default, all your connections are saved in ```~/.config/pac/pac.yml```.  Keeping a safe copy of this file will ensure you can restore them from a fresh copy of Ásbrú Connection Manager.
+
 ## What are and how to use a "Cluster" in Ásbrú Connection Manager ?
 
 See article [Create and Manage Clusters](https://github.com/asbru-cm/asbru-cm/wiki/Create-and-Manage-Clusters) written by [Hans Peyrot](https://github.com/hanspr)
