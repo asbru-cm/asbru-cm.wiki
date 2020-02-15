@@ -35,7 +35,9 @@ An open source project would not exist without many other open initiatives.  Thi
 
 ### Main application
 
-- [gtk2-perl](http://gtk2-perl.sourceforge.net/), a set of Perl bindings for Gtk+.
+- [perl](https://www.perl.org/), a highly capable, feature-rich programming language with over 30 years of development.
+- [gtk3-perl](https://metacpan.org/pod/Gtk3), perl interface to the 3.x series of the gtk+ toolkit.
+- [openssh](https://www.openssh.com/), a suite of secure networking utilities based on the Secure Shell protocol, which provides a secure channel over an unsecured network in a client–server architecture.
 
 ### Website
 
