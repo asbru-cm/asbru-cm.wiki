@@ -41,14 +41,16 @@ As of today, the core Ásbrú Connection Manager is releasing packages and neces
 - [Ubuntu "Bionic" 18.04](http://releases.ubuntu.com/bionic/)
 - [Ubuntu "Cosmic" 18.10](http://releases.ubuntu.com/cosmic/)
 - [Ubuntu "Disco" 18.09](http://releases.ubuntu.com/disco/)
+- [Ubuntu "Eoan" 19.10](http://releases.ubuntu.com/eoan/)
 - [Linux Mint 18.2 Sonya](https://linuxmint.com/release.php?id=29)
 - [Linux Mint 18.3 Sylvia](https://linuxmint.com/release.php?id=31)
 - [Linux Mint 19 Tara](https://linuxmint.com/release.php?id=32)
 - [Linux Mint 19.1 Tessa](https://linuxmint.com/release.php?id=34)
-- [Fedora 26](https://docs.fedoraproject.org/f26/release-notes/index.html)
-- [Fedora 27](https://docs.fedoraproject.org/f27/release-notes/index.html)
-- [Fedora 28](https://docs.fedoraproject.org/f28/release-notes/index.html)
-- [Fedora 29](https://docs.fedoraproject.org/f29/release-notes/index.html)
+- [Fedora 29](https://docs.fedoraproject.org/en-US/fedora/f29/release-notes/)
+- [Fedora 30](https://docs.fedoraproject.org/en-US/fedora/f30/release-notes/)
+- [Fedora 31](https://docs.fedoraproject.org/en-US/fedora/f31/release-notes/)
+- [CentOS 7](https://wiki.centos.org/Manuals/ReleaseNotes/CentOS7.1908]
+- [CentOS 8](https://wiki.centos.org/Manuals/ReleaseNotes/CentOS8.1905)
 - [Manjaro](https://manjaro.org/)
 
 Please contact us if you can help building package for other distributions.
@@ -78,7 +80,7 @@ The main language is Perl so if you have some knowledge in that language or if y
 
 ## Code quality
 
-Please also note that code quality is important so if you just want to review the code and contribute by suggesting minor quality improvements, we will be happy to merge your pull requests as well.
+Please also note that code quality is important; we create a [coding standard](https://github.com/asbru-cm/asbru-cm/blob/master/CODING_STANDARD.md) that describes how we expect to code to be.   Our code is not yet fully compliant with this standard so if you just want to review the code and contribute by suggesting minor quality improvements, we will be happy to merge your pull requests as well.
 
 ## Triaging issues
 
@@ -102,6 +104,7 @@ Let the world know this project exists !  There are many ways but here are a few
 
 - Star the project on GitHub (https://github.com/asbru-cm/asbru-cm/stargazers)
 - Mark the project as an alternative of ... (https://alternativeto.net/software/asbru-connection-manager/)
+- Explain why you believe Ásbrú Connection Manager should be better ranked in the list of best SSH clients for Linux (https://www.slant.co/topics/11030/~ssh-clients-for-linux)
 - Write a review of the project and let us know so we can add it to [our references](https://github.com/asbru-cm/asbru-cm/wiki/Press-Articles-&-References).
 
 ## Financial
@@ -115,9 +118,9 @@ Even a symbolic contribution will be greatly appreciated.
 
 Unless a blocking issue would be found, our plan is to release a stable version of Ásbrú Connection Manager (on average) every 4 months.
 
-Please make sure new features are developed by contributing to the project :)
+Please make sure new features are developed by contributing to the project :)  And don't hesitate to let us know which feature you believe should be included in our next (milestone)[https://github.com/asbru-cm/asbru-cm/milestones].
 
-## Perl is not very popular and Gtk2 is obsolete, why don't you migrate to <write your favorite technology> ?
+## Perl is not very popular, why don't you migrate to <write your favorite technology> ?
 
 Our main objective is to build a new community project based on [PAC Manager](https://github.com/perseo22/pacmanager) that would guarantee that David's work is not lost and gets properly supported.
 
@@ -127,12 +130,10 @@ We also strongly believe that a technology migration will be required to ensure 
 
 If you have knowledge and time to work on a new version that would be based on your favorite technology, please join us so we can start this together.
 
-## When will you release a version based on Gtk3 ?
-
-This is a major change that will require a lot of time and effort.  There is no clear view on when a new version will be ready.  Or even if it will even be ready ;-p
-
-Please join our efforts by looking at our [migration project](https://github.com/asbru-cm/asbru-cm/projects/1) and feel free to contribute.
-
 ## When will you release a version for Windows and Mac ?
 
-Not before we have finalized the port to Gtk3 (see above).
+This is not foreseen today.
+
+The expected amount of work is probably important since we are relying on many system commands like ssh, nc, vncviewer, xfreerdp, etc.  So we'll need to find cross-platform replacement for all of them.
+
+If you have any knowledge on how to package Perl and Gtk3 project on those platforms and wanted to contributed, let us know !
