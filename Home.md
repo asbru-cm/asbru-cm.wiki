@@ -14,6 +14,7 @@ Please read our [FAQ](https://github.com/asbru-cm/asbru-cm/wiki/Frequently-Asked
 - [on Fedora](https://github.com/asbru-cm/asbru-cm/wiki/installation-on-fedora)
 - [on Mint](https://github.com/asbru-cm/asbru-cm/wiki/installation-on-mint)
 - [on Debian](https://github.com/asbru-cm/asbru-cm/wiki/installation-on-debian)
+- [on CentOS](https://github.com/asbru-cm/asbru-cm/wiki/Installation-on-CentOS)
 - [Pre-built packages](https://github.com/asbru-cm/asbru-cm/releases)
 - [Manual installation](https://github.com/asbru-cm/asbru-cm/wiki/Manual-installation)
 
