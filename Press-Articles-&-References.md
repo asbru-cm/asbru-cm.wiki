@@ -5,6 +5,10 @@ They are talking about our project (a bit more than just a copy/paste of our [RE
 - https://jeudiel.com/pasando-de-mremoteng-a-asbru-connection-manager-pac-manager/
 - https://8d9.ru/program/asbru-connection-manager
 
+Videos:
+
+- https://www.youtube.com/watch?v=mgHG86cGxuQ
+
 Other references:
 
 - https://www.maketecheasier.com/software/asbru-connection-manager/
