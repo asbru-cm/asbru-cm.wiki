@@ -11,9 +11,10 @@ All builds are post-fixed with a build number (-1, -2, ...).
 # Release instructions
 
 - Close all issue tickets which have been taken care of in this release cycle.
-- Update change logs in the following files:
+- Update change logs & news in the following files:
   - [dist/deb/debian/changelog](https://github.com/asbru-cm/asbru-cm/blob/master/dist/deb/debian/changelog)
   - [dist/rpm/asbru.spec](https://github.com/asbru-cm/asbru-cm/blob/master/dist/rpm/asbru.spec)
+  - [NEWS.md](https://github.com/asbru-cm/asbru-cm/blob/master/NEWS.md)
 - (If not yet done) Update $APPVERSION in the following file:
   - [lib/PACUtils.pm](https://github.com/asbru-cm/asbru-cm/blob/master/lib/PACUtils.pm)
 - Check copyright years in all files but especially in the following file (for the "about" message):
