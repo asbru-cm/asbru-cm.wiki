@@ -16,15 +16,15 @@ Yes, see an example in the article [Two-factor Authentication](https://github.co
 
 By [@Prototype-X](https://github.com/Prototype-X)
 
-Task: append hosts and groups from ````pac-src.yml```` to ````pac-dst.yml````
+Task: append hosts and groups from ````asbru-src.yml```` to ````asbru-dst.yml````
 
-- Open ````pac-src.yml```` and copy all between tags ````environments:```` and ````tmp:````
-- Paste to ````pac-dst.yml```` between last host variables: [] and ````tmp:````
-- Find in ````pac-src.yml````: ````__PAC__ROOT__:````, copy children UUID
-- Find in ````pac-dst.yml````: first ````__PAC__ROOT__:````, paste children UUID
-- Find in ````pac-dst.yml```` second ````__PAC__ROOT__:```` and remove it
-- Save file ````pac-dst.yml````
-- Import connections from ````pac-dst.yml````
+- Open ````asbru-src.yml```` and copy all between tags ````environments:```` and ````tmp:````
+- Paste to ````asbru-dst.yml```` between last host variables: [] and ````tmp:````
+- Find in ````asbru-src.yml````: ````__PAC__ROOT__:````, copy children UUID
+- Find in ````asbru-dst.yml````: first ````__PAC__ROOT__:````, paste children UUID
+- Find in ````asbru-dst.yml```` second ````__PAC__ROOT__:```` and remove it
+- Save file ````asbru-dst.yml````
+- Import connections from ````asbru-dst.yml````
 
 ## How to use a Putty Private Key (.ppk) in Ásbrú Connection Manager
 
