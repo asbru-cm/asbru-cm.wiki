@@ -4,6 +4,10 @@ On this page you will find some tips (and sometimes tricks ;-p) to better use Á
 
 By default, all your connections are saved in ```~/.config/asbru/asbru.yml```.  Keeping a safe copy of this file will ensure you can restore them from a fresh copy of Ásbrú Connection Manager.
 
+## My changes to ```~/.config/asbru/asbru.yml``` are ignored, what is wrong ?
+
+Before loading ```~/.config/asbru/asbru.yml```, Ásbrú reads a cached version of the same file from ```~/.config/asbru/asbru.nfreeze```.  So if you make any manual change to ```~/.config/asbru/asbru.yml```, please make sure you delete ```~/.config/asbru/asbru.nfreeze``` before starting Ásbrú to ensure that your changes are properly loaded.
+
 ## What are and how to use a "Cluster" in Ásbrú Connection Manager ?
 
 See article [Create and Manage Clusters](https://github.com/asbru-cm/asbru-cm/wiki/Create-and-Manage-Clusters) written by [Hans Peyrot](https://github.com/hanspr)
