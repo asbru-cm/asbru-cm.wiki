@@ -2,7 +2,7 @@ On this page you will find some tips (and sometimes tricks ;-p) to better use Á
 
 ## How do I keep a safe copy of my connections list ?
 
-By default, all your connections are saved in ```~/.config/pac/pac.yml```.  Keeping a safe copy of this file will ensure you can restore them from a fresh copy of Ásbrú Connection Manager.
+By default, all your connections are saved in ```~/.config/asbru/asbru.yml```.  Keeping a safe copy of this file will ensure you can restore them from a fresh copy of Ásbrú Connection Manager.
 
 ## What are and how to use a "Cluster" in Ásbrú Connection Manager ?
 
