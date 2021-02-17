@@ -4,6 +4,7 @@ They are talking about our project (a bit more than just a copy/paste of our [RE
 - https://www.root.cz/clanky/softwarova-sklizen-8-11-2017/
 - https://jeudiel.com/pasando-de-mremoteng-a-asbru-connection-manager-pac-manager/
 - https://8d9.ru/program/asbru-connection-manager
+- https://en.linuxportal.info/tutorials/graphical-user-interface/desktop-applications/convenient-use-of-terminal-windows-with-the-help-of-the-asbru-connection-manager
 
 Videos:
 
