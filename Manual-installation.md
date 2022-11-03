@@ -16,7 +16,7 @@ If you don't want to use any of the pre-built package, here are instructions to 
 ### Start application
 
     $ cd asbru-cm
-    $ ./absru
+    $ ./absru-cm
 
 ### Additional information for Debian systems
 
