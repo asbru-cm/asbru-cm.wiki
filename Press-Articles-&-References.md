@@ -7,6 +7,7 @@ They are talking about our project (a bit more than just a copy/paste of our [RE
 - https://en.linuxportal.info/tutorials/graphical-user-interface/desktop-applications/convenient-use-of-terminal-windows-with-the-help-of-the-asbru-connection-manager
 - https://titanwolf.org/Network/Articles/Article?AID=02800cbd-5950-4f4d-a1f1-9f707498dfe2#gsc.tab=0
 - https://nerdgirl.dk/tag/asbru-cm/
+- https://www.how2shout.com/linux/3-best-ssh-gui-client-tools-for-linux-distros/
 
 Videos:
 
