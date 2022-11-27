@@ -1,6 +1,6 @@
 They are talking about our project (a bit more than just a copy/paste of our [README](https://github.com/asbru-cm/asbru-cm/blob/master/README.md)):
 
-- https://snork.ca/posts/2020-05-09-is-that-really-pac-manager/
+- https://snork.ca/posts/2020-05-09-is-that-really-pac-manager/   [updated 2022-11-26]
 - https://www.root.cz/clanky/softwarova-sklizen-8-11-2017/
 - https://jeudiel.com/pasando-de-mremoteng-a-asbru-connection-manager-pac-manager/
 - https://8d9.ru/program/asbru-connection-manager
@@ -12,6 +12,7 @@ They are talking about our project (a bit more than just a copy/paste of our [RE
 Videos:
 
 - https://www.youtube.com/watch?v=mgHG86cGxuQ
+- https://www.youtube.com/watch?v=pKbHphfEP2A
 
 Other references:
 
