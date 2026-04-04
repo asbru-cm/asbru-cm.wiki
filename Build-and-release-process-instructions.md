@@ -26,6 +26,10 @@ All builds are post-fixed with a build number (-1, -2, ...).
 
 # Generate CHANGELOG.md
 
+The Changelog is generated automatically upon each push to master.
+
+## Old Instructions
+
 After releasing a new version don't forget to generate a new CHANGELOG.md
 
 - Get the github_changelog_generator from here: https://github.com/github-changelog-generator/github-changelog-generator
