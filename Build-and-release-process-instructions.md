@@ -1,6 +1,6 @@
 # Automated builds
 
-All commits on any published branch on the [Ásbrú CM repository](https://github.com/asbru-cm/asbru-cm) will create a new build job on [Travis CI](https://travis-ci.org/asbru-cm/asbru-cm/branches).
+All commits on any published branch on the [Ásbrú CM repository](https://github.com/asbru-cm/asbru-cm) will create a new build job on Github Actions
 
 Tagged commits will be deployed to our [main repository](https://packagecloud.io/asbru-cm/asbru-cm).
 
